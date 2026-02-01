@@ -1,0 +1,101 @@
+incubation_centre,founder_experience_level,startup_sector,funding_received,revenue_generated,employees_count,year,trend
+"SKUAST K Innovation, Incubation & Entrepreneurship Centre",Experienced,Agri-Tech,147.97,274.63,69,2015,Stable
+"SKUAST K Innovation, Incubation & Entrepreneurship Centre",Experienced,Biotech,146.08,336.16,34,2016,Stable
+"SKUAST K Innovation, Incubation & Entrepreneurship Centre",Experienced,Fintech,165.68,403.79,47,2017,Stable
+"SKUAST K Innovation, Incubation & Entrepreneurship Centre",Experienced,AI&ML,176.3,512.2,72,2018,Growth
+"SKUAST K Innovation, Incubation & Entrepreneurship Centre",Intermediate,Tech,249.35,496.7,19,2019,Stable
+"SKUAST K Innovation, Incubation & Entrepreneurship Centre",Intermediate,Fintech,175.41,400.58,64,2020,Stable
+"SKUAST K Innovation, Incubation & Entrepreneurship Centre",Experienced,Agri-Tech,170.63,434.57,15,2021,Growth
+"SKUAST K Innovation, Incubation & Entrepreneurship Centre",Experienced,Tech,141.66,304.09,18,2022,Stable
+"SKUAST K Innovation, Incubation & Entrepreneurship Centre",Beginner,Agri-Tech,251.22,613.19,31,2023,Stable
+"SKUAST K Innovation, Incubation & Entrepreneurship Centre",Intermediate,AI&ML,170.54,366.61,19,2024,Stable
+RABI SKUAST Jammu,Intermediate,Tech,119.81,236.12,24,2015,Stable
+RABI SKUAST Jammu,Beginner,E&C,90.43,240.21,30,2016,Growth
+RABI SKUAST Jammu,Experienced,Biotech,119.02,258.84,61,2017,Stable
+RABI SKUAST Jammu,Experienced,Fintech,146.11,312.51,80,2018,Stable
+RABI SKUAST Jammu,Experienced,Tech,193.75,424.53,57,2019,Stable
+RABI SKUAST Jammu,Intermediate,Agri-Tech,119.97,219.24,65,2020,Stable
+RABI SKUAST Jammu,Intermediate,AI&ML,232.19,684.55,10,2021,Growth
+RABI SKUAST Jammu,Experienced,Biotech,207.18,597.15,39,2022,Growth
+RABI SKUAST Jammu,Experienced,Biotech,152.09,447.53,8,2023,Growth
+RABI SKUAST Jammu,Beginner,E&C,105.87,305.98,14,2024,Growth
+SMVDU Incubation Centre,Experienced,E&C,198.18,584.02,70,2015,Growth
+SMVDU Incubation Centre,Experienced,Tech,174.09,482.28,50,2016,Growth
+SMVDU Incubation Centre,Intermediate,Tech,215.18,426.78,72,2017,Stable
+SMVDU Incubation Centre,Beginner,Fintech,234.79,564.64,69,2018,Stable
+SMVDU Incubation Centre,Experienced,Agri-Tech,253.89,455.71,51,2019,Decline
+SMVDU Incubation Centre,Intermediate,AI&ML,109.97,300.29,22,2020,Growth
+SMVDU Incubation Centre,Experienced,AI&ML,116.62,238.49,64,2021,Stable
+SMVDU Incubation Centre,Experienced,AI&ML,110.12,232.64,54,2022,Stable
+SMVDU Incubation Centre,Intermediate,Fintech,120.85,195.59,54,2023,Decline
+SMVDU Incubation Centre,Experienced,Tech,205.67,609.08,41,2024,Growth
+University Business Incubation Centre,Experienced,E&C,203.87,429.41,8,2015,Stable
+University Business Incubation Centre,Experienced,AI&ML,121.32,281.7,76,2016,Stable
+University Business Incubation Centre,Intermediate,Agri-Tech,56.69,112.36,25,2017,Stable
+University Business Incubation Centre,Experienced,Agri-Tech,176.52,265.27,8,2018,Decline
+University Business Incubation Centre,Beginner,Fintech,269.6,641.31,29,2019,Stable
+University Business Incubation Centre,Experienced,Tech,101.32,237.94,75,2020,Stable
+University Business Incubation Centre,Beginner,Biotech,174.49,422.51,26,2021,Stable
+University Business Incubation Centre,Intermediate,AI&ML,201.63,529.69,40,2022,Growth
+University Business Incubation Centre,Experienced,Biotech,213.78,638.05,34,2023,Growth
+University Business Incubation Centre,Experienced,Agri-Tech,121.23,223.12,58,2024,Stable
+IIT Jammu I3C,Intermediate,Biotech,187.33,482.94,75,2015,Growth
+IIT Jammu I3C,Beginner,Agri-Tech,151.17,274.41,25,2016,Stable
+IIT Jammu I3C,Intermediate,E&C,193.2,374.22,17,2017,Stable
+IIT Jammu I3C,Experienced,Tech,71.12,194.3,45,2018,Growth
+IIT Jammu I3C,Beginner,AI&ML,113.76,303.38,9,2019,Growth
+IIT Jammu I3C,Experienced,AI&ML,60.07,131.19,51,2020,Stable
+IIT Jammu I3C,Beginner,Agri-Tech,115.79,285.11,32,2021,Stable
+IIT Jammu I3C,Experienced,AI&ML,120.36,246.34,54,2022,Stable
+IIT Jammu I3C,Experienced,Biotech,169.87,469.23,68,2023,Growth
+IIT Jammu I3C,Beginner,E&C,144.18,362.26,63,2024,Growth
+IIED & GIF,Experienced,Fintech,207.42,475.04,19,2015,Stable
+IIED & GIF,Experienced,Biotech,172.12,277.42,9,2016,Decline
+IIED & GIF,Intermediate,Fintech,186.15,413.83,48,2017,Stable
+IIED & GIF,Beginner,Fintech,146.23,342.71,23,2018,Stable
+IIED & GIF,Beginner,Agri-Tech,237.95,569.05,67,2019,Stable
+IIED & GIF,Intermediate,Tech,100.21,251.56,31,2020,Growth
+IIED & GIF,Beginner,Biotech,165.92,346.37,68,2021,Stable
+IIED & GIF,Beginner,Fintech,49.23,143.89,70,2022,Growth
+IIED & GIF,Beginner,Agri-Tech,161.62,352.18,26,2023,Stable
+IIED & GIF,Intermediate,AI&ML,194.99,381.16,30,2024,Stable
+New Gen-IEDC Kashmir University,Experienced,Agri-Tech,133.62,241.24,61,2015,Stable
+New Gen-IEDC Kashmir University,Intermediate,Biotech,95.74,203.55,68,2016,Stable
+New Gen-IEDC Kashmir University,Intermediate,Agri-Tech,85.89,142.38,23,2017,Decline
+New Gen-IEDC Kashmir University,Experienced,Biotech,181.17,429.46,16,2018,Stable
+New Gen-IEDC Kashmir University,Intermediate,Tech,230.2,567.49,56,2019,Stable
+New Gen-IEDC Kashmir University,Beginner,Tech,144.97,264.19,62,2020,Stable
+New Gen-IEDC Kashmir University,Beginner,Biotech,144.15,301.98,59,2021,Stable
+New Gen-IEDC Kashmir University,Intermediate,E&C,178.02,501.64,79,2022,Growth
+New Gen-IEDC Kashmir University,Intermediate,Biotech,-4.7,-7.78,36,2023,Decline
+New Gen-IEDC Kashmir University,Experienced,AI&ML,168.42,447.01,52,2024,Growth
+NIF Kashmir University,Experienced,AI&ML,149.27,346.58,15,2015,Stable
+NIF Kashmir University,Experienced,E&C,214.64,607.6,31,2016,Growth
+NIF Kashmir University,Beginner,AI&ML,137.42,410.29,12,2017,Growth
+NIF Kashmir University,Intermediate,Tech,126.64,266.45,14,2018,Stable
+NIF Kashmir University,Experienced,AI&ML,98.34,176.92,36,2019,Decline
+NIF Kashmir University,Intermediate,E&C,83.2,129.44,55,2020,Decline
+NIF Kashmir University,Intermediate,Fintech,228.92,678.69,58,2021,Growth
+NIF Kashmir University,Intermediate,Fintech,86.58,257.68,55,2022,Growth
+NIF Kashmir University,Experienced,Tech,111.53,207.35,44,2023,Stable
+NIF Kashmir University,Experienced,Tech,100.58,281.58,35,2024,Growth
+CIED-IUST Awantipora,Intermediate,AI&ML,84.61,144.22,22,2015,Decline
+CIED-IUST Awantipora,Intermediate,AI&ML,151.0,337.59,22,2016,Stable
+CIED-IUST Awantipora,Experienced,Biotech,183.35,538.28,5,2017,Growth
+CIED-IUST Awantipora,Intermediate,Agri-Tech,99.76,200.36,63,2018,Stable
+CIED-IUST Awantipora,Beginner,AI&ML,205.15,391.71,40,2019,Stable
+CIED-IUST Awantipora,Beginner,Biotech,159.89,433.11,33,2020,Growth
+CIED-IUST Awantipora,Beginner,AI&ML,198.96,536.28,74,2021,Growth
+CIED-IUST Awantipora,Experienced,Fintech,115.74,304.39,68,2022,Growth
+CIED-IUST Awantipora,Intermediate,AI&ML,225.78,552.96,52,2023,Stable
+CIED-IUST Awantipora,Experienced,E&C,194.63,334.09,65,2024,Decline
+IIM Jammu Incubator,Intermediate,E&C,146.57,260.86,64,2015,Decline
+IIM Jammu Incubator,Experienced,Tech,188.56,396.22,51,2016,Stable
+IIM Jammu Incubator,Intermediate,E&C,118.82,267.23,48,2017,Stable
+IIM Jammu Incubator,Beginner,E&C,177.56,421.24,37,2018,Stable
+IIM Jammu Incubator,Intermediate,Agri-Tech,156.74,265.18,42,2019,Decline
+IIM Jammu Incubator,Beginner,Tech,108.12,216.48,58,2020,Stable
+IIM Jammu Incubator,Beginner,Fintech,97.35,177.49,46,2021,Stable
+IIM Jammu Incubator,Intermediate,Agri-Tech,160.7,468.25,53,2022,Growth
+IIM Jammu Incubator,Beginner,Tech,219.44,460.14,8,2023,Stable
+IIM Jammu Incubator,Beginner,Tech,65.87,195.68,78,2024,Growth
